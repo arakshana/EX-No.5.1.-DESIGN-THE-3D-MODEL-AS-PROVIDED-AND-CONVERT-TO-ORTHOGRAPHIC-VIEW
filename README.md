@@ -1,5 +1,6 @@
 # EX No.5.1.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
 ## DATE:
+## NAME: RAKSHANA A
 
 ## AIM: 
 To create orthographic view of given 3D model
@@ -37,6 +38,8 @@ Switch to drawing mode from design mode
 
 ## OUTPUT
 
+<img width="1600" height="803" alt="EX-5 1" src="https://github.com/user-attachments/assets/121f577a-e4b0-4c74-98d9-5d358fef7db4" />
+<img width="702" height="495" alt="EX-5 1(EDM)" src="https://github.com/user-attachments/assets/7e5ea0cd-8c08-45ab-a4f3-57d1fc3f803f" />
 
 ## RESULT:
 Thus, the given 3D model is converted into orthographic view.
